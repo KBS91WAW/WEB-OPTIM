@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <RootNamespace>WarehouseX</RootNamespace>
+    <AssemblyName>WarehouseX</AssemblyName>
+    <!-- Emit optimised IL even in Debug builds so benchmark numbers are meaningful. -->
+    <Optimize>true</Optimize>
+    <!-- Profile-Guided Optimisation: JIT uses runtime feedback to hot-path inline & branch. -->
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.0" />
+  </ItemGroup>
+</Project>
